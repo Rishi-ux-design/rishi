@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Data Collection</title>
+</head>
+<body>
+
+<h3>User Details</h3>
+
+<form>
+  Name: <br>
+  <input type="text" id="name" oninput="collectData()"><br><br>
+
+  Email: <br>
+  <input type="email" id="email" oninput="collectData()"><br><br>
+
+  Message: <br>
+  <textarea id="message" oninput="collectData()"></textarea>
+</form>
+
+<h4>Collected Data (Live)</h4>
+<p id="output"></p>
+
+<script>
+function collectData() {
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let message = document.getElementById("message").value;
+
+  document.getElementById("output").innerHTML =
+    "Name: " + name + "<br>" +
+    "Email: " + email + "<br>" +
+    "Message: " + message;
+}
+</script>
+
+</body>
+</html>
